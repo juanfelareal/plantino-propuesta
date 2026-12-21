@@ -249,6 +249,19 @@ strong{font-weight:600;color:var(--ink);}
 .member b{font-size:15px;}
 @media (max-width:720px){.team{grid-template-columns:repeat(2,1fr);gap:22px 14px;}.metas{grid-template-columns:1fr;}.row{grid-template-columns:36px 1fr;}}
 @media print{.rows,.metas{break-inside:avoid;}}
+html{scroll-behavior:smooth;}section[id]{scroll-margin-top:56px;}
+.nav{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line);}
+.nav-in{max-width:880px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.nav a{text-decoration:none;}
+.nav-links{display:flex;gap:20px;font-size:14px;color:var(--ink-2);}
+.nav-links a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px;}
+.nav-cta{background:var(--ink);color:var(--on-dark);font-size:14px;font-weight:500;padding:9px 18px;border-radius:999px;white-space:nowrap;}
+.btns.left{justify-content:flex-start;}
+.btn-dark{background:var(--ink);color:var(--on-dark);}
+.btn-line{border:1px solid var(--line-2);color:var(--ink);}
+.title .metas{margin-top:44px;}
+@media (max-width:720px){.nav-in{padding:10px 18px;flex-wrap:wrap;gap:8px 16px;}.nav-links{order:3;width:100%;overflow-x:auto;white-space:nowrap;scrollbar-width:none;padding:4px 0;}section[id]{scroll-margin-top:92px;}.title{padding-top:20px;}#costos .rtable{font-size:12px;}#costos .rtable th,#costos .rtable td{padding:11px 7px;}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
 .sub{font-size:22px;font-weight:500;letter-spacing:-.02em;margin-top:44px;}
 .rtable tr.total{display:table-row;}
 .label{font-size:11px !important;}
@@ -262,15 +275,15 @@ section > p.fine{font-size:13px;color:var(--muted);}
 </style>
 </head>
 <body>
-<div class="doc">
-
-  <header class="doc-head">
-    <div class="lr"><img src="assets/iso.png" alt="">LA REAL <span class="x">×</span> <img class="cl" src="assets/plantino.png" alt="Plantino Snacks"></div>
-    <div class="doc-meta">Propuesta · Diciembre 2026</div>
-  </header>
+<nav class="nav"><div class="nav-in">
+  <a class="lr" href="#inicio"><img src="assets/iso.png" alt="LA REAL"><span class="x">×</span><img class="cl" src="assets/plantino.png" alt="Plantino Snacks"></a>
+  <div class="nav-links"><a href="#incluye">Qué incluye</a><a href="#plan">Plan</a><a href="#nosotros">LA REAL</a><a href="#inversion">Inversión</a><a href="#costos">Costos del canal</a></div>
+  <a class="nav-cta" href="mailto:juanfe@larealmarketing.com?subject=Propuesta%20Plantino">Escribirnos</a>
+</div></nav>
+<div class="doc" id="inicio">
 
   <div class="title">
-    <p class="label"><span class="dot"></span>Growth Partner · Ecommerce</p>
+    <p class="label"><span class="dot"></span>Propuesta · Diciembre 2026</p>
     <h1>Un canal de venta en línea propio <b>para Plantino.</b></h1>
     <p class="lede">Tienda, contenido, pauta y email marketing a cargo de un solo equipo, con un arranque gradual y una parte del pago atada a lo que se venda.</p>
     <div class="pills">
@@ -278,6 +291,12 @@ section > p.fine{font-size:13px;color:var(--muted);}
       <span class="pill"><span class="dot"></span>Contenido UGC</span>
       <span class="pill"><span class="dot"></span>Pauta en Meta</span>
       <span class="pill"><span class="dot"></span>Email marketing</span>
+    </div>
+    <div class="btns left"><a class="btn btn-dark" href="#inversion">Ver la inversión</a><a class="btn btn-line" href="#plan">Ver el plan</a></div>
+    <div class="metas">
+      <div class="meta"><span class="k">Valor fijo</span><div class="n">$4M</div><span class="t">+ IVA al mes, los cuatro servicios</span></div>
+      <div class="meta"><span class="k">Comisión</span><div class="n">5%</div><span class="t">+ IVA sobre la venta neta de la tienda</span></div>
+      <div class="meta"><span class="k">Pauta sugerida</span><div class="n">$5M</div><span class="t">al mes, directo a Meta</span></div>
     </div>
   </div>
 
@@ -290,7 +309,7 @@ section > p.fine{font-size:13px;color:var(--muted);}
     <p class="note">Es una carrera de media maratón. <strong>La velocidad la pone la inversión en pauta</strong>, y los primeros meses son para aprender qué producto, qué mensaje y qué público compran.</p>
   </section>
 
-  <section>
+  <section id="incluye">
     <p class="label">Qué incluye</p>
     <h2>Cuatro servicios, <b>un solo equipo.</b></h2>
     <ul class="inc">
@@ -309,7 +328,7 @@ section > p.fine{font-size:13px;color:var(--muted);}
       <div class="site-card"><p class="label">LA REAL</p><h3>Traer la venta</h3>
         <ul class="li"><li>Diseñar, montar y optimizar la tienda</li><li>Conectar pagos y logística</li><li>Producir los videos y las piezas</li><li>Manejar la pauta y el email</li><li>Medir y reportar</li></ul></div>
       <div class="site-card"><p class="label">Plantino</p><h3>Cumplir la entrega</h3>
-        <ul class="li"><li>Producción e inventario disponible</li><li>Alistar y despachar los pedidos</li><li>Servicio al cliente</li><li>Presupuesto de pauta</li><li>Producto para los creadores y aprobaciones</li></ul></div>
+        <ul class="li"><li>Producción e inventario disponible</li><li>Alistar y despachar los pedidos</li><li>Servicio al cliente</li><li>Presupuesto de pauta y costos del canal</li><li>Producto para los creadores y aprobaciones</li></ul></div>
     </div>
   </section>
 
@@ -320,7 +339,7 @@ section > p.fine{font-size:13px;color:var(--muted);}
     <p>Cuando el volumen lo justifique, el inventario pasa a la bodega de un operador como Melonn, que se encarga de almacenar, alistar y entregar. La tienda queda lista para conectarse en cualquiera de los dos modelos.</p>
   </section>
 
-  <section>
+  <section id="plan">
     <p class="label">Plan de trabajo</p>
     <h2>Los primeros <b>90 días.</b></h2>
     <div class="plan">
@@ -339,7 +358,7 @@ section > p.fine{font-size:13px;color:var(--muted);}
     <p class="note">Primero dejamos la casa en orden y después invertimos en pauta. En las primeras dos o tres semanas de contenido <strong>es normal que haya más ajustes</strong>: es parte de aprender cómo habla la marca.</p>
   </section>
 
-  <section>
+  <section id="nosotros">
     <p class="label">Quiénes somos</p>
     <h2>Más de una década <b>haciendo crecer ecommerce.</b></h2>
     <p>Somos una agencia de ecommerce de Medellín. Trabajamos con marcas de alimentos, moda, cuidado personal y hogar, desde las que apenas arrancan hasta las que ya venden en todo el país.</p>
@@ -368,7 +387,7 @@ section > p.fine{font-size:13px;color:var(--muted);}
     <div class="logos-card" id="logos"></div>
   </section>
 
-  <section>
+  <section id="inversion">
     <p class="label">Inversión</p>
     <h2>Lo que cuesta, <b>sin letra pequeña.</b></h2>
     <div class="offer">
@@ -401,7 +420,7 @@ section > p.fine{font-size:13px;color:var(--muted);}
         <tr><td>Valor fijo LA REAL</td><td class="num">$4.000.000</td><td class="num">$12.000.000</td></tr>
         <tr><td>IVA del valor fijo (19%)</td><td class="num">$760.000</td><td class="num">$2.280.000</td></tr>
         <tr><td>Pauta en Meta, recomendada</td><td class="num">$5.000.000</td><td class="num">$15.000.000</td></tr>
-        <tr class="total"><td>Total antes de comisión</td><td class="num">$9.760.000</td><td class="num">$29.280.000</td></tr>
+        <tr class="total"><td>Total antes de comisión y costos del canal</td><td class="num">$9.760.000</td><td class="num">$29.280.000</td></tr>
       </tbody>
     </table></div>
     <p class="fine">Los 3 meses de pauta son un tope, no un gasto fijo: la pauta solo se enciende cuando termine el setup inicial. Si arranca en el mes 2, en los primeros 90 días serían $10.000.000 y el total bajaría a $24.280.000.</p>
@@ -413,25 +432,56 @@ section > p.fine{font-size:13px;color:var(--muted);}
     <div class="rtable-wrap"><table class="rtable">
       <thead><tr><th>Venta neta del mes</th><th class="num">Pedidos aprox.</th><th class="num">Comisión 5%</th><th class="num">Fijo + comisión</th></tr></thead>
       <tbody>
-        <tr><td>$3.000.000</td><td class="num">30</td><td class="num">$150.000</td><td class="num">$4.150.000</td></tr>
-        <tr><td>$10.000.000</td><td class="num">100</td><td class="num">$500.000</td><td class="num">$4.500.000</td></tr>
-        <tr><td>$20.000.000</td><td class="num">200</td><td class="num">$1.000.000</td><td class="num">$5.000.000</td></tr>
-        <tr><td>$40.000.000</td><td class="num">400</td><td class="num">$2.000.000</td><td class="num">$6.000.000</td></tr>
+        <tr><td>$3.000.000</td><td class="num">36</td><td class="num">$150.000</td><td class="num">$4.150.000</td></tr>
+        <tr><td>$10.000.000</td><td class="num">120</td><td class="num">$500.000</td><td class="num">$4.500.000</td></tr>
+        <tr><td>$20.000.000</td><td class="num">240</td><td class="num">$1.000.000</td><td class="num">$5.000.000</td></tr>
+        <tr><td>$40.000.000</td><td class="num">475</td><td class="num">$2.000.000</td><td class="num">$6.000.000</td></tr>
       </tbody>
     </table></div>
-    <p class="fine">Valores antes de IVA. Pedidos calculados con una compra promedio de $100.000, cercana a los packs que hoy tienen en Mercado Libre. Son ejemplos para entender el modelo, no una proyección.</p>
+    <p class="fine">Valores antes de IVA. Pedidos calculados con una compra promedio de $100.000 con IVA, cercana a los packs que hoy tienen en Mercado Libre. Son ejemplos para entender el modelo, no una proyección.</p>
     <p class="note">Para ser claros: <strong>al comienzo la inversión va a ser mayor que la venta.</strong> En el setup inicial sacamos el margen por producto y calculamos cuánto hay que vender para que el canal se pague solo. Con ese número revisamos cada mes si se acelera, se sostiene o se ajusta.</p>
   </section>
 
-  <section>
-    <p class="label">Costos de terceros</p>
-    <h2>Lo que se paga <b>a cada plataforma.</b></h2>
+  <section id="costos">
+    <p class="label">Costos del canal</p>
+    <h2>Lo que cuesta <b>tener la tienda abierta.</b></h2>
+    <p>Vender en línea tiene costos que no son de LA REAL. Se pagan directo a cada plataforma, desde las cuentas de Plantino. Unos son fijos y pequeños; la mayoría solo aparece cuando hay una venta.</p>
+
+    <h3 class="sub">Qué se paga y a quién</h3>
     <ul class="inc">
-      <li><div>Shopify, plan Basic<span>US$25 al mes, o US$19 al mes con pago anual, más 2% por venta al usar una pasarela externa.</span></div></li>
-      <li><div>Pasarela de pagos<span>Alrededor de 3% por venta, según la pasarela que elijan.</span></div></li>
-      <li><div>Envíos<span>Según la transportadora. Se le cobran al cliente, los asume la marca o se reparten: lo definimos con el margen de cada pack.</span></div></li>
-      <li><div>Plataforma de email<span>Depende del tamaño de la base de datos. Al inicio es bajo.</span></div></li>
+      <li><div>Shopify · mensualidad<span>Plan Basic: US$25 al mes, o US$19 al mes si se paga el año. Es la plataforma de la tienda.</span></div></li>
+      <li><div>Shopify · comisión por venta<span>2% de cada venta, por usar una pasarela de pagos externa.</span></div></li>
+      <li><div>Pasarela de pagos<span>Tarjetas y PSE. Como referencia, Wompi cobra 2,65% + $700 + IVA por transacción aprobada. En una compra de $100.000 son cerca de $3.990.</span></div></li>
+      <li><div>Klaviyo · email marketing<span>Gratis hasta 250 contactos activos y 500 correos al mes. Después, desde US$20 al mes, y sube con la base de datos.</span></div></li>
+      <li><div>Envíos y empaque<span>Depende del peso, la ciudad y la transportadora. En snacks puede pesar mucho en el margen, por eso vendemos por packs. Lo cotizamos en el setup inicial y definimos cuánto paga el cliente y cuánto la marca.</span></div></li>
+      <li><div>Operador logístico · solo si se usa<span>Almacenamiento y alistamiento por pedido. No aplica mientras despachen ustedes.</span></div></li>
     </ul>
+
+    <h3 class="sub">Cuánto se va en cada venta</h3>
+    <p class="p">Ejemplo con una compra de $100.000, IVA incluido, pagada con tarjeta o PSE:</p>
+    <div class="rtable-wrap"><table class="rtable">
+      <thead><tr><th>Concepto</th><th class="num">Por venta</th></tr></thead>
+      <tbody>
+        <tr><td>Pasarela de pagos</td><td class="num">$3.990</td></tr>
+        <tr><td>Comisión de Shopify, 2%</td><td class="num">$2.000</td></tr>
+        <tr><td>Comisión LA REAL, 5% + IVA sobre la venta neta</td><td class="num">$5.000</td></tr>
+        <tr class="total"><td>Total</td><td class="num">$10.990</td></tr>
+      </tbody>
+    </table></div>
+    <p class="fine">Quedan $89.010 para cubrir IVA del producto, producción, empaque, envío y pauta. La venta neta del ejemplo es de $84.034, suponiendo IVA del 19%.</p>
+
+    <h3 class="sub">Cuánto suma en el mes</h3>
+    <div class="rtable-wrap"><table class="rtable">
+      <thead><tr><th>Pedidos al mes</th><th class="num">30</th><th class="num">100</th><th class="num">200</th></tr></thead>
+      <tbody>
+        <tr><td>Shopify, mensualidad</td><td class="num">$86.000</td><td class="num">$86.000</td><td class="num">$86.000</td></tr>
+        <tr><td>Shopify, 2%</td><td class="num">$60.000</td><td class="num">$200.000</td><td class="num">$400.000</td></tr>
+        <tr><td>Pasarela de pagos</td><td class="num">$120.000</td><td class="num">$399.000</td><td class="num">$797.000</td></tr>
+        <tr><td>Klaviyo</td><td class="num">$0</td><td class="num">$69.000</td><td class="num">$69.000</td></tr>
+        <tr class="total"><td>Total plataformas</td><td class="num">$266.000</td><td class="num">$754.000</td><td class="num">$1.352.000</td></tr>
+      </tbody>
+    </table></div>
+    <p class="fine">No incluye envíos, empaque, pauta ni LA REAL. Compras de $100.000 y dólar a $3.446 (TRM del 21 de diciembre de 2026). Tarifas públicas consultadas en diciembre de 2026: cada plataforma puede cambiarlas y puede sumar impuestos a su mensualidad.</p>
   </section>
 
   <div class="next">
